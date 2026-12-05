@@ -31,7 +31,7 @@ ssh agent47@10.10.X.X
 
 * **Rule of the Room:** Every flag follows the format `username{md5sum}` and acts as the password for the next user (`su <next_user>`).
 
-![Initial SSH Login](PoC/Screenshot_12.png)
+![Initial SSH Login](PoC/01-nmap-scan.png)
 
 ---
 
