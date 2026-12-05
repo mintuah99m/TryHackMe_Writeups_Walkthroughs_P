@@ -49,7 +49,7 @@ ssh agent47@10.10.X.X
 | **mission7** | `base64 -d` | Decode a Base64-encoded flag string. |
 | **mission8** | Binary / Hex Decoding | Convert binary/hex strings using `xxd -r -p` or CyberChef. |
 | **mission9** | File Permissions (`chmod`) | Add read permission (`chmod +r flag.txt`) before reading. |
-| **mission10** | `find & grep` | Extract readable text from a binary file (`grep -rn "mission" . & find . name "flag.txt 2>/dev/null" `). |
+| **mission10** | `find & grep` | Extract readable text from a binary file (`grep -rn "mission" .) & (find . -name "flag.txt" 2>/dev/null" `). |
 | **mission11** | `env` / `.bashrc` | Check environment variables (`env`) or shell config files. |
 | **mission12** | `gzip -d` / Archive | Decompress compressed files (`gunzip flag.gz`). |
 | **mission13** | `diff` | Compare two files to spot the hidden flag (`diff file1 file2`). |
