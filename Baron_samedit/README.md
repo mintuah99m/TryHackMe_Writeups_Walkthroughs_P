@@ -88,7 +88,10 @@ Confirming elevated privileges and retrieving the root flag:
 ```bash
 id
 # Output: uid=0(root) gid=0(root) groups=0(root),1000(tryhackme)
-
+whoami
+#root
+cd /root
+ls
 cat /root/flag.txt
 # Output: THM{********************}
 ```
