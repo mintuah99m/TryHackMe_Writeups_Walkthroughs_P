@@ -9,7 +9,7 @@
 * **Room Link:** [TryHackMe | Linux Agency](https://tryhackme.com/room/linuxagency)
 * **Difficulty:** Medium
 * **Theme:** HITMAN (Agent 47)
-* **Author:** [Your Name]
+* **Author:** MD.SYFUL HAQUE
 
 ---
 
